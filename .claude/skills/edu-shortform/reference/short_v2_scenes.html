@@ -1,0 +1,67 @@
+<!-- data-in: 장면 길이 대비 등장 시점(0~1). data-grow: 너비/높이 애니메이션. data-count: 숫자 카운트업 -->
+<section id="hook" class="scene">
+  <p class="kicker" data-in="0">알고 계셨나요?</p>
+  <h1 class="huge" data-in="0.08">한강은<br>세계에서 손꼽히게</h1>
+  <h1 class="huge red" data-in="0.35">성질 급한 강</h1>
+  <div class="waves" data-in="0.5"><i></i><i></i><i></i></div>
+</section>
+
+<section id="define" class="scene">
+  <p class="kicker" data-in="0">강의 성격을 보여주는 숫자</p>
+  <h1 class="big" data-in="0.05">하상계수</h1>
+  <div class="tanks">
+    <div class="tank" data-in="0.35"><div class="water" data-grow="h" data-to="18" data-at="0.4"></div><b>가장 적을 때</b></div>
+    <div class="vs" data-in="0.45">:</div>
+    <div class="tank" data-in="0.5"><div class="water" data-grow="h" data-to="92" data-at="0.55"></div><b>가장 많을 때</b></div>
+  </div>
+  <p class="note" data-in="0.75">숫자가 클수록 <em>물 높이가 널뛰는</em> 강</p>
+</section>
+
+<section id="world" class="scene">
+  <p class="kicker" data-in="0">해외의 큰 강들</p>
+  <h1 class="big" data-in="0.03">대체로 얌전합니다</h1>
+  <div class="bars">
+    <div class="row" data-in="0.12"><span>콩고강</span><div class="bar teal" data-grow="w" data-to="20" data-at="0.14"></div><strong>1 : 4</strong></div>
+    <div class="row" data-in="0.25"><span>템스강</span><div class="bar teal" data-grow="w" data-to="40" data-at="0.27"></div><strong>1 : 8</strong></div>
+    <div class="row" data-in="0.38"><span>라인강</span><div class="bar teal" data-grow="w" data-to="90" data-at="0.40"></div><strong>1 : 18</strong></div>
+  </div>
+  <p class="note" data-in="0.65">일 년 내내 <em>물 높이가 비슷</em></p>
+</section>
+
+<section id="korea" class="scene">
+  <p class="kicker" data-in="0">그런데 한국은</p>
+  <div class="stat" data-in="0.05"><span>한강</span><b class="red">1 : <i data-count="393" data-at="0.08"></i></b></div>
+  <div class="stat" data-in="0.45"><span>섬진강</span><b class="red">1 : <i data-count="715" data-at="0.5"></i></b></div>
+  <div class="bars small" data-in="0.65">
+    <div class="row"><span>라인강</span><div class="bar teal" data-grow="w" data-to="2.5" data-at="0.66"></div></div>
+    <div class="row"><span>한강</span><div class="bar red" data-grow="w" data-to="55" data-at="0.7"></div></div>
+    <div class="row"><span>섬진강</span><div class="bar red" data-grow="w" data-to="100" data-at="0.75"></div></div>
+  </div>
+</section>
+
+<section id="why" class="scene">
+  <p class="kicker" data-in="0">왜 이렇게 다를까?</p>
+  <div class="card" data-in="0.05"><em>01</em><h2>여름에 몰리는 비</h2><p>장마·집중호우가 한철에 쏟아짐</p></div>
+  <div class="card" data-in="0.45"><em>02</em><h2>가파른 산지 지형</h2><p>빗물이 순식간에 강으로 모임</p></div>
+</section>
+
+<section id="dunchi" class="scene">
+  <p class="kicker" data-in="0">그래서 생긴 것</p>
+  <h1 class="big" data-in="0.03">한강의 <span class="red">넓은 둔치</span></h1>
+  <svg class="xsec" viewBox="0 0 900 520" data-in="0.1">
+    <defs><clipPath id="ch2"><path d="M0 120 L150 120 L230 330 L330 330 L380 470 L520 470 L570 330 L670 330 L750 120 L900 120 L900 0 L0 0Z"/></clipPath></defs>
+    <path d="M0 120 L150 120 L230 330 L330 330 L380 470 L520 470 L570 330 L670 330 L750 120 L900 120 L900 520 L0 520Z" fill="#C9A77C"/>
+    <g clip-path="url(#ch2)"><rect id="flood" x="0" y="420" width="900" height="200" fill="#5BB4D6" data-grow="y" data-from="420" data-to-y="200" data-at="0.45"/></g>
+    <text x="280" y="310" class="lbl" data-in="0.2">둔치</text><text x="620" y="310" class="lbl" data-in="0.2">둔치</text>
+  </svg>
+  <div class="legend">
+    <p data-in="0.15"><b class="teal">평소</b> 산책로 · 공원</p>
+    <p data-in="0.5"><b class="red">큰비</b> 강물이 차오르는 자리</p>
+  </div>
+</section>
+
+<section id="outro" class="scene dark">
+  <h1 class="huge" data-in="0">다음에 한강공원 가면</h1>
+  <h1 class="huge" data-in="0.3">이 숫자, <span class="red">1 : 393</span></h1>
+  <p class="note" data-in="0.55">떠올려 보세요</p>
+</section>

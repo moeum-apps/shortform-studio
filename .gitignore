@@ -1,0 +1,5 @@
+node_modules/
+_build/
+index.html
+*.mp4
+photos/cand/
